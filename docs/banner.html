@@ -1,0 +1,45 @@
+<div class="banner">
+    <div class="banner-glow"></div>
+    <div class="banner-text">LYRIQLIVE™ STUDIO</div>
+</div>
+
+<style>
+.banner {
+    position: relative;
+    width: 100%;
+    height: 140px;
+    background: linear-gradient(90deg, #00111a, #002b3d, #00111a);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    border-bottom: 2px solid #00eaff;
+}
+
+.banner-glow {
+    position: absolute;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle, rgba(0,234,255,0.4), transparent 70%);
+    animation: glowMove 6s infinite linear;
+}
+
+@keyframes glowMove {
+    0% { transform: translate(-30%, -30%); }
+    50% { transform: translate(30%, 30%); }
+    100% { transform: translate(-30%, -30%); }
+}
+
+.banner-text {
+    position: relative;
+    font-size: 42px;
+    font-weight: bold;
+    letter-spacing: 6px;
+    color: #00eaff;
+    text-shadow:
+        0 0 10px #00eaff,
+        0 0 20px #00eaff,
+        0 0 40px #0088aa,
+        0 0 80px #005577;
+}
+</style>

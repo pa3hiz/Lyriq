@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Karaoke Player – LYRIQLIVE™</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: #000;
+            color: #fff;
+            font-family: Arial, Helvetica, sans-serif;
+            text-align: center;
+        }
+
+        h1 {
+            margin-top: 40px;
+            color: #00eaff;
+            text-shadow: 0 0 10px #00eaff;
+        }
+
+        p {
+            opacity: 0.8;
+            margin-bottom: 30px;
+        }
+
+        .player-box {
+            background: #111;
+            border: 1px solid #222;
+            border-radius: 12px;
+            padding: 25px;
+            width: 90%;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        input {
+            margin-top: 20px;
+        }
+
+        a {
+            color: #00eaff;
+            text-decoration: none;
+            display: inline-block;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+
+<body>
+
+<h1>Karaoke Player</h1>
+<p>Upload een MP3‑bestand en zing mee met je eigen karaoke‑track.</p>
+
+<div class="player-box">
+    <audio id="player" controls></audio>
+    <br>
+    <input type="file" accept="audio/*" onchange="loadSong(event)">
+</div>
+
+<a href="index.html">← Terug naar home</a>
+
+<script>
+function loadSong(event) {
+    const file = event.target.files[0];
+    const player = document.getElementById('player');
+    player.src = URL.createObjectURL(file);
+    player.play();
+}
+</script>
+
+</body>
+</html>
